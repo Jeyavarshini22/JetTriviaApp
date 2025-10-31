@@ -225,6 +225,20 @@ fun QuestionDisplay(
                         fontSize = 17.sp)
 
                 }
+
+                Button(onClick = { onPreviousClicked(questionIndex.value)},
+                    modifier = Modifier.padding(3.dp)
+                        .align(alignment = Alignment.CenterHorizontally),
+                    shape = RoundedCornerShape(34.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = AppColors.mLightBlue)) {
+
+                    Text(text = "Previous",
+                        modifier= Modifier.padding(4.dp),
+                        color = AppColors.mOffWhite,
+                        fontSize = 17.sp)
+
+                }
             }
 
         }
